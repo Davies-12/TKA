@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My bini yg ngambek</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: "Comic Sans MS", Arial, sans-serif;
+        background: linear-gradient(135deg, #ffc4e1, #ffe6f4,#e8c9ff);
+        min-height: 100vh;
+        overflow-x: hidden;
+        color: #c0447d;
+        text-align: center;
+        padding: 25px;
+    }
+    .floating {
+        position: fixed;
+        font-size: 25px;
+        pointer-events: none;
+        animation: float 4s infinite ease-in-out;
+    }
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-20px) rotate(10deg);
+        }
+    }
+    .countainer {
+        background: rgba(255, 255, 255, 0.88);
+        max-width: 480px;
+        margin: auto;
+        border-radius: 35px;
+        border: 4px solid white;
+        box-shadow: 0 10px 35px #ff8ac755;
+    }
+    h1 {
+        color: #ff4f9a;
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+    h2 {
+        color: #e85a9c;
+        margin: 15px 0;
+    }
+    p {
+        line-height: 1.8;
+        margin: 15px 0;
+    }
+    .teddy {
+        font-size: 90px;
+        cursor: pointer;
+        display: inline-block;
+        animation: bounce 2s infinite;
+    }
+    @keyframes bounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: rotateY(-15px);
+        }
+    }
+    button {
+        border: none;
+        padding: 14px 20px;
+        margin: 8px;
+        border-radius: 30px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+        font-family: inherit;
+    }
+    button:hover {
+        transform: scale(1.08);
+    }
+    .pink {
+        background: #ff69a9;
+        color: white;
+        box-shadow: 0 5px 12px #ff69a944;
+    }
+    .light {
+        background: #ffe0ef;
+        color: #d83e86;
+    }
+    .purple {
+        background: #d9b5ff;
+        color: white;
+    }
+    .yellow {
+        background: #ffe68c;
+        color: #b76b27;
+    }
+    .section {
+        display: none;
+        background: #fff0f8;
+        padding: 20px;
+        border-radius: 25px;
+        margin-top: 20px;
+        border: 2px dashed #ff9dc9;
+    }
+    .envelope {
+        font-size: 80px;
+        cursor: pointer;
+    }
+    .gift {
+        font-size: 85px;
+        cursor: pointer;
+        animation: bounce 1.5s infinite;
+    }
+    #message {
+        font-weight: bold;
+        color: #e75491;
+        background: #ffe4f1;
+        border-radius: 20px;
+        padding: 15px;
+        margin-top: 15px;
+    }
+    .heart {
+        position: fixed;
+        top: -30px;
+        pointer-events: none;
+        animation: fall linear forwards;
+    }
+    @keyframes fall {
+        to {
+            transform: translateY(110vh) rotate(720deg);
+            opacity: 0;
+        }
+    }
+    .footer {
+        font-size: 12px;
+        color: #c77ba3;
+        margin-top: 25px;
+    }
+</style>
+</head>
+<body>
+    <div class="floating" style="top:5%;left:5%">💗</div>
+    <div class="floating" style="top:10%;right:8%">🎀</div>
+    <div class="floating" style="top:50%;left:3%">🌸</div>
+    <div class="floating" style="bottom:10%;right:5%">💕</div>
+    <div class="floating" style="bottom:20%;left:8%">🧸</div>
+    <div class="floating" style="top:30%;right:4%">✨</div>
+
+    <div class="countainer">
+        <h1>Hii, My Binii🎀</h1>
+         <div class="teddy" onclick="teddyClick()">🧸</div>
+         <p id="sapaan">
+            Ekhmm... ada yang mau minta maaf nih😅
+            <br>
+            tapi sebelumnya, kamu harus klik-klik dulu yaww!
+         </p>
+         
+         <button class="pink" onclick="bukaSurat()">💌Open my Letter</button>
+         <button class="light" onclick="manyun()">😠Aku masih marah</button>
+         <button class="purple" onclick="peluk()">🧸Peluk jauh</button>
+
+         <div class="section" id="surat">
+            <h2>Dear my bini💕</h2>
+            <div class="envelope" onclick="suratClick()">💌</div>
+            <p id="isiSurat">
+                Aku mau minta maaf dari hati aku yang terdalam, sayang
+                <br><br>
+                Aku sadar kalau sikap aku atau perkataan aku mungkin bikin kamu sedih,
+                bikin kamu kecewa, males sama aku, marah, ataupun kesel sama aku
+                <br><br>
+                Aku mau selalu mau memperbaiki hubungan ini di setiap ada keributan
+                <br><br>
+                Aku bukan bt bukan karna aku lagi cape jadi limpahin kekamu aku ga ada
+                niatan begitu sedikit pun
+                <br><br>
+                sebnernya aku agak kecewa aja karna hal yang kita janjiin ga jadi 
+                ataupun kamu udah lakuin sama temenmu, iya aku salah aku tau dari semuanya aku minta maaf.
+                <br><br>
+                untuk sekarang take your time, relax se relaxnya ya aku ikut seneng bisa liat senyummu di sg,
+                silakan have fun sama diri kamu sendiri aku tidak ganggu. bukannya aku ga butuh kamu,
+                aku selalu nyariin kamu dimana pun dan kapanpun
+                <br><br>
+                seperti yang selalu aku bilang ke kamu, aku bakal biarkan bunga ku berkembang walaupun
+                bukan di tempatku aku bahagia walaupun bukan di tempatku, mekarlah di tempat yang kamu inginkan
+                <br><br>
+                gapai semua cita-citamu itu ya, aku tetep disini sama kaya awal aku bilang ke kamu. aku sadar 
+                aku terlalu ke kamu aku minta maaf, ga seharusnya aku begitu aku sadar inti dari permasalahan ini Aku
+                <br><br>
+                Aku ga pernah bosan sama senyummu, selalu tersenyum yaa untuk siapapun itu senyummu itu candu,aku harap
+                akhir akhir ini kamu ga kenapa kenapa selalu bahagia selalu ya aku seneng liatnya walaupun bukan karna Aku
+                <br><br>
+                maaf atas kesalahpahaman ini maaf atas semuanya, maaf atas sikapku perasaanku pikiranku yang terlalu over 
+                <br><br>
+                i'm really Sorry, Loveu.
+            </p>
+            <button class="yellow" onclick="bukaHadiah()">🎁There's a surprise!</button>
+         </div>
+        <div class="section" id="hadiah">
+            <h2>Yay! A LITTLE GIFT</h2>
+            <div class="gift" onclick="bukaEnding()">
+                <p>Hadiah ini Masih kekunci euyy....
+                    <br>
+                    Coba klik kotaknya sampe kebuka de😅
+                </p>
+            </div>
+            <div class="section" id="ending">
+                <h1>YIPPIEE💗💗</h1>
+                <div style="font-size: 80px;">🧸💐💖</div>
+                <h2>YOU ARE MY FAVORITE PERSON</h2>
+                <P>
+                    Aku sayang kamu selalu, sekarang besok dan seterusnya, dimanapun dan kapanpun
+                    <br><br>
+                    Aku ga maksa kamu langsung baik-baik aja
+                    <br><br>
+                    Aku cuman pengen kita ngobrol lagi, main lagi, beresin semuanya bareng bareng,
+                    evaluasi yang udah kita lewatin semuannya
+                    <br><br>
+                    Thankyou For being your
+                    <br>
+                    I LOVE YOU, Always.
+                </P>
+                <button class="pink" onclick="loveRain()">💕 Make It Rain Love</button>
+                <button class="light" onclick="alert('Kamu tetap Berharga dan Pantas di sayang. jangan lupa senyum yaa🎀💕')">🌷Little reminder</button>
+            </div>
+            <div id="message" style="display: none;"></div>
+            <div class="footer">
+                Made with love, effort, and a little bit of panic
+                <br>
+                - from your favorit silly boy
+            </div>
+        </div>
+
+        <script>
+            function teddyClick() {
+                document.getElementById("sapaan").innerHTML =
+                "AWWW kamu klik aku 😭💗 teddy bear ini pengen bilang: jangan lupa senyum yaa 💐💖"
+
+                loveRain();
+            }
+            function bukaSurat() {
+                document.getElementById("surat").style.display = "block";
+
+                loveRain();
+            }
+            function suratClick() {
+                document.getElementById("isiSurat").innerHTML +=
+                "<br><br>💗 P.S Aku benera Minta maaf. Selalu aku usahain kamu.";
+            }
+            function manyun(){
+                const pesan = [
+                    "Yahhh:) masih manyun😭 padahal mau aku beliin dimsum, takoyaki, matcha, hehehe",
+                    "Bearnya ikut sedih nih 😔🧸",
+                    "gapapa kok kalo masih marah atau kesel sama aku💗",
+                    "Aku nggak akan maksa kamu buat langsung maafin aku💕",
+                    "Sending you a tinny virtual Flower 💐, btw kalo mau langsung chat aja hehe"
+                ];
+                const random = Math.floor(Math.random()* pesan.length);
+                document.getElementById("message").style.display = "block";
+                document.getElementById("message").innerHTML = 
+                pesan[random];
+
+                flowerRain();
+            }
+            function peluk() {
+                document.getElementById("message").style.display = "block";
+                document.getElementById("message").innerHTML = 
+                "🧸💗 VIRTUAL HUG SENT! Semoga harimu sedikit lebih baik yaa💐";
+                
+                loveRain();
+            }
+            function bukaHadiah() {
+                document.getElementById("hadiah").style.display = "block";
+
+                flowerRain();
+            }
+            let klikHadiah = 0 ;
+            function bukaEnding() {
+                klikHadiah++;
+                if (klikHadiah < 3) {
+                    document.querySelector(".gift").innerHTML = "🎁";
+                    document.getElementById("message").style.display = "block";
+                    document.getElementById("message").innerHTML = 
+                    "EITSSS belum bukan 😭 klik lagi yaa!"
+                } else {
+                    document.querySelector(".gift").innerHTML = "💝";
+                    document.getElementById("message").style.display = "block";
+
+                    loveRain();
+                }
+            }
+            function loveRain() {
+                const emoji = ["💗","💕","💖","🌸","✨","🎀"];
+                for (let i = 0; i < 40; i++) {
+                    let love = document.createElement("div");
+                    love.className = "heart";
+                    love.innerHTML =
+                    emoji[Math.floor(Math.random() * emoji.length)];
+                    love.style.fontSize = 
+                    (Math.random() * 25 + 15) + "px";
+                    love.style.animationDuration = 
+                    (Math.random() * 2 + 2) + "s";
+                    document.body.appendChild(love);
+                    setTimeout(() => {
+                        love.remove();
+                    }, 4000);
+                }
+                function flowerRain() {
+                    const flowers = ["🌸","🌷","🌹","💐","🎀"]
+                    for (let i = 0; i , 25; i++) {
+                        let flower = document.createElement("div");
+                        flower.className = "heart";
+                        flower.innerHTML = 
+                        flowers[Math.floor(Math.random() * flowers.length)];
+                        flower.style.left = Math.random() * 100 + "vw";
+                        flower.style.fontSize = "25px";
+                        flower.style.animationDuration = "3s;"
+                        document.body.appendChild(flower);
+                        setTimeout(() => {
+                            flower.remove();
+                        }, 4000);
+                    }
+                }
+            }
+        </script>
+ 
+</body>
+
+</html>
